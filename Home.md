@@ -172,6 +172,15 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |**Call To Arms**|4|When the sigil bearer is played, the creatures to it's left and right will immediately attack.||
 |**Splash Damage**|4|When the sigil bearer strikes a slot, creatures to the left and right of that slot also take 1 damage.||
 |**Phantasmic**|1|At the end of the owner's turn, the sigil bearer will move in the direction the sigil is pointing. It will pass through obstructions, and wrap around to the other side of the board if it hits the edge.||
+|**Filter Feeder**|4|When a creature adjacent to the sigil bearer dies, the sigil bearer gains 1 power or 1 health.||
+|**Wavering Strike**|0|At the end of each turn, the sigil bearer will alternate between attacking one slot to the left of it's normal targets, or one slot to the right of it's normal targets.||
+|**Pinnacle Strike**|5|The sigil bearer will strike all opponent slots when it attacks.||
+|**Odd Strike**|4|The sigil bearer will strike all odd indexed opponent slots.||
+|**Even Strike**|4|The sigil bearer will strike all even indexed opponent slots.||
+|**Valuable**|2|When the sigil bearer dies, it's owner gains an amount of currency.|Gives 2 teeth in act 1, 3 foils in act 2, and 3 robobucks in act 3.|
+|**Thief**|2|When the sigil bearer kills a creature, the player gains 1 currency.||
+|**Center Strike**|4|The sigil bearer will strike all opponent slots except for those in the leftmost and rightmost lanes.||
+|**Herald**|4|When the sigil bearer kills a creature, creatures to the left and right of the bearer gain 1 power.||
 |**Waterborne Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Waterborne sigil.||
 |**Sprinter Latch**|0|When the sigil bearer dies, it's owner chooses a card to gain the Sprinter sigil.||
 |**Burning Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Burning sigil.||
@@ -192,6 +201,8 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |**Bone Strike**|4|2<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the sigil bearer will strike the creature opposing it for 1 damage.||
 |**Upgrade Subroutine**|3|Complex|When the sigil bearer kills another creature, this sigil gains a point. When activated, the sigil bearer's owner is presented with a coice of three sigils with which to permanently upgrade the sigil bearer, spending some points. The more points accumulated before activation, the higher quality the presented options can be.||
 |**Causality**|2|1<img align="center" src="https://tinyurl.com/3ca4amy8">|When activated, picks one of the following effects to trigger: Nothing, Deal 1 damage directly to the opponent, Increase the power of one of your cards by 1, or increase the health of one of your cards by 1.||
+|**Carnivore**|2|1<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer gains 3 power.||
+|**Deadbeat**|1|*Free*|When activated, the owner may pick another creature on their side of the board, and kill it.||
 
 </details>
 
