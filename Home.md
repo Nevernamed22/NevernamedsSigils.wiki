@@ -201,7 +201,7 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |**Bone Strike**|4|2<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the sigil bearer will strike the creature opposing it for 1 damage.||
 |**Upgrade Subroutine**|3|Complex|When the sigil bearer kills another creature, this sigil gains a point. When activated, the sigil bearer's owner is presented with a coice of three sigils with which to permanently upgrade the sigil bearer, spending some points. The more points accumulated before activation, the higher quality the presented options can be.||
 |**Causality**|2|1<img align="center" src="https://tinyurl.com/3ca4amy8">|When activated, picks one of the following effects to trigger: Nothing, Deal 1 damage directly to the opponent, Increase the power of one of your cards by 1, or increase the health of one of your cards by 1.||
-|**Carnivore**|2|1<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer gains 3 power.||
+|**Carnivore**|2|2<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer gains 3 power.||
 |**Deadbeat**|1|*Free*|When activated, the owner may pick another creature on their side of the board, and kill it.||
 
 </details>
