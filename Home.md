@@ -332,7 +332,6 @@ A list of properties which modders using this sigil pack may apply to their card
 |SummonerAdoptsMods|If set to any value, options given by the summoner sigil when applied to the card will adopt the card's modifications.|
 |NumberOfSummonerAddedSigils|If set to a number, card options given by the summoner sigil will have that number of randomly chosen added sigils.|
 |NumberOfSummonerOptions|If set to a number, the summoner sigil will give that number of options instead of the default 3.|
-|LegionCardOverride|If set to a valid card ID, will determine what creatures the card gives with the Legion sigil.|
 |VenatorTransformation|If set to a valid card ID, will determine what the card transforms into with the Venator sigil.|
 
 </details>
