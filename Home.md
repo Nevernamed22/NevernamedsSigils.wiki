@@ -1,5 +1,5 @@
 # Nevernamed's Sigilarium
-Adds a wide collection of sigils across all acts of Inscryption, with a focus on Act 1 / Kaycee's Mod. Also includes variable stats, and a new tribe!
+Adds a wide collection of sigils across all acts of Inscryption, with a focus on Act 1 / Kaycee's Mod. Also includes variable stats and tribes!
 For those looking to use my sigils in their own mods, the mod GUID is 'nevernamed.inscryption.sigils'
 
 ## Cards
@@ -19,7 +19,7 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |**Clone Grub**|*Free*|0|2|Fledgling|*None*||Parthenogenesis|Evolves into whatever created the Clone Grub via the Parthenogenesis sigil.|
 |**Enchanted Pine**|*Free*|0|2|Mighty Leap, Gem Dependent|*None*||Woodsie Lord||
 |**Unnatural Creature**|*Free*|1|1||*None*||SigilShedder||
-|**Mess**|*Free*|0|2||*None*||Stinky||
+|**Mess**|*Free*|0|2|Stinky|*None*||Incontinent||
 |**Termite**|2<img align="center" src="https://tinyurl.com/3afzj9ca">|1|2||Insect||Termite King, Termatriarch||
 |**Mayfly**|1<img align="center" src="https://tinyurl.com/3afzj9ca">|1|1|Airborne, Brittle|Insect||Buzz Off||
 |**The Prospector**|2<img align="center" src="https://tinyurl.com/2h32echh">|2|3|Guardian, Gold Rush|||Copier||
