@@ -24,6 +24,8 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |**Mayfly**|1<img align="center" src="https://tinyurl.com/3afzj9ca">|1|1|Airborne, Brittle|Insect||Buzz Off||
 |**The Prospector**|2<img align="center" src="https://tinyurl.com/2h32echh">|2|3|Guardian, Gold Rush|||Copier||
 |**Royal Dominguez**|5<img align="center" src="https://tinyurl.com/3afzj9ca">|1|3|Skeleton Crew, Fire In The Hole|||Copier||
+|**Remote Controller**|1<img align="center" src="https://tinyurl.com/3kmtw322">|0|2||||Remote Controlled||
+|**Spirit Beast**|1<img align="center" src="https://tinyurl.com/2h32echh">|1|2||||Legion||
 
 </details>
 
@@ -181,6 +183,23 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |**Thief**|2|When the sigil bearer kills a creature, the player gains 1 currency.||
 |**Center Strike**|4|The sigil bearer will strike all opponent slots except for those in the leftmost and rightmost lanes.||
 |**Herald**|4|When the sigil bearer kills a creature, creatures to the left and right of the bearer gain 1 power.||
+|**Revolve**|3|When the sigil bearer is played, all creatures on the board move one space clockwise.||
+|**Divisibility Strike**|4|The sigil bearer alternates between the effects of Odd Strike and Even Strike at the end of each turn.||
+|**Venator**|3|When the sigil bearer kills a creature, it will transform to or from an alternate form.|If the sigil bearer does not have a set alternate form, it will instead alternate between having and not having a +2 power buff upon scoring a kill.|
+|**Summoner**|3|When the sigil bearer is played, the player is presented a selection of three random creatures. They may choose one to be created in their hand.||
+|**Sharpest Quills**|3|When the sigil bearer is struck, the striker takes 3 damage.||
+|**Sinister Strike**|4|The sigil bearer will also strike the space to the left of the opposing space when it attacks.||
+|**Dexter Strike**|4|The sigil bearer will also strike the space to the right of the opposing space when it attacks.||
+|**Remote Controlled**|3|When the sigil bearer is played, a Remote Controller is created in the player's hand. When the remote controller is struck, the sigil bearer will attack the striker.||
+|**Pushover**|-1|The sigil bearer will perish if it is opposed by a creature.||
+|**Healshield**|2|If the sigil bearer does not take damage or lose the armored sigil for a turn, it will gain the Armored sigil at the start of the next turn.||
+|**Sentriple**|4|When a creature moves in front of the sigil bearer, that creature, as well as any adjacent creatures to it, are dealt 1 damage.||
+|**Bloodrunner**|1|When the sigil bearer strikes a creature it will move in the direction the sigil is pointing.||
+|**Surging Quills**|2|When the sigil bearer is struck, it deals damage to the striker equal to how many times it has taken damage in the battle.||
+|**Split Sentry**|3|When a creature moves in front of the sigil bearer, cards adjacent to that creature are dealt 1 damage.||
+|**Snare**|3|When the sigil bearer is played, it consumes the opposing creature. The opposing creature will be released back into the opposing space when the sigil bearer perishes.||
+|**Bully**|1|The sigil bearer will strike the least powerful opponent card when it attacks.||
+|**Legion**|4|When struck, the sigil bearer will create a number of Spirit Beasts in the owner's hand equal to how much health the sigil bearer has remining. After this, the sigil bearer will perish.|Configurable.|
 |**Waterborne Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Waterborne sigil.||
 |**Sprinter Latch**|0|When the sigil bearer dies, it's owner chooses a card to gain the Sprinter sigil.||
 |**Burning Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Burning sigil.||
@@ -190,19 +209,20 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 
 ### Activated Sigils
 
-|Sigil Name|Power Level|Cost|Description|Notes|
-|-|:-:|:-:|:-:|:-:|
-|**Fetch**|1|1<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the sigil bearer will move in the direction the sigil is pointing.||
-|**Remove**|0|*Free*|When activated, the sigil bearer will die.||
-|**Eternal Gallop**|5|*Free*|When activated, the sigil bearer will move in the direction the sigil is pointing.||
-|**Flip**|0|*Free*|When activated, the sigil bearer has a 50/50 chance to either gain +1 power and health, or die.||
-|**Dredge**|4|4<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the player may search their deck for any card and add it to their hand.||
-|**Bonefed**|2|2<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the sigil bearer is healed for 3 health.|Cannot overheal.|
-|**Bone Strike**|4|2<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the sigil bearer will strike the creature opposing it for 1 damage.||
-|**Upgrade Subroutine**|3|Complex|When the sigil bearer kills another creature, this sigil gains a point. When activated, the sigil bearer's owner is presented with a coice of three sigils with which to permanently upgrade the sigil bearer, spending some points. The more points accumulated before activation, the higher quality the presented options can be.||
-|**Causality**|2|1<img align="center" src="https://tinyurl.com/3ca4amy8">|When activated, picks one of the following effects to trigger: Nothing, Deal 1 damage directly to the opponent, Increase the power of one of your cards by 1, or increase the health of one of your cards by 1.||
-|**Carnivore**|2|2<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer gains 3 power.||
-|**Deadbeat**|1|*Free*|When activated, the owner may pick another creature on their side of the board, and kill it.||
+|Icon|Sigil Name|Power Level|Cost|Description|Notes|
+|-|:-:|:-:|:-:|:-:|:-:|
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202455501-ac160ddf-622d-4ed9-ba09-5c084db30452.png">|**Fetch**|1|1<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the sigil bearer will move in the direction the sigil is pointing.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202454128-9a4d4188-86e9-42b6-9397-0dc9ec396f13.png">|**Remove**|0|*Free*|When activated, the sigil bearer will die.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202455704-8f317b07-e2e9-4822-92c6-49acd6aa3624.png">|**Eternal Gallop**|5|*Free*|When activated, the sigil bearer will move in the direction the sigil is pointing.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202455793-d9f1f0fe-54ad-480a-8d6f-d1176df88d72.png">|**Flip**|0|*Free*|When activated, the sigil bearer has a 50/50 chance to either gain +1 power and health, or die.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202455869-733697f8-60bf-4a12-ad53-6128dd68827f.png">|**Dredge**|4|4<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the player may search their deck for any card and add it to their hand.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202455404-b8440ddf-4e31-4b6d-a98e-ca54dd81458b.png">|**Bonefed**|2|2<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the sigil bearer is healed for 3 health.|Cannot overheal.|
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202456127-a92ad567-3d19-4cd5-a37e-5931baef9f80.png">|**Bone Strike**|4|2<img align="center" src="https://tinyurl.com/3afzj9ca">|When activated, the sigil bearer will strike the creature opposing it for 1 damage.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202456280-e28d8530-a8e0-4d38-a069-dbb778fe6ef0.png">|**Upgrade Subroutine**|3|Complex|When the sigil bearer kills another creature, this sigil gains a point. When activated, the sigil bearer's owner is presented with a coice of three sigils with which to permanently upgrade the sigil bearer, spending some points. The more points accumulated before activation, the higher quality the presented options can be.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202454788-c303f088-7863-4c64-af82-e9478c287383.png">|**Causality**|2|1<img align="center" src="https://tinyurl.com/3ca4amy8">|When activated, picks one of the following effects to trigger: Nothing, Deal 1 damage directly to the opponent, Increase the power of one of your cards by 1, or increase the health of one of your cards by 1.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202455111-847135da-2d78-4d16-a710-ce2659b4b6c8.png">|**Carnivore**|2|2<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer gains 3 power.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202455221-fb0bb85d-c30c-4a8b-b075-9c08296e39fc.png">|**Deadbeat**|1|*Free*|When activated, the owner may pick another creature on their side of the board, and kill it.||
+|<img align="center" src="https://user-images.githubusercontent.com/71043695/202454913-be6e7890-9949-4555-8391-7016e70aa813.png">|**Bloodbait**|1|1<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer will return to the owner's hand.||
 
 </details>
 
@@ -228,6 +248,7 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |One Half Squirrels|Power|Value represented is equal to half the number of Squirrels remaining in the player's side deck.||
 |Sin Eater|Power|Value represented is equal to the number of sigils which were present on the cards sacrificed to play the bearer.||
 |Ambitious|Power|Value represented is equal to the highest damage number present on the board.|Recalculates at the start of each turn.|
+|Strength In Numbers|Power|Value represented is equal to the number of creatures with the Strength in Numbers ability on the board, including opponent creatures.||
 
 </details>
 
@@ -245,6 +266,7 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |AbsorbOtherCards|While the bearer is on the board, any non-side-deck cards played on the same side of the board will be 'absorbed' into the bearer.</br>The bearer will add the stats and sigils of any absorbed cards onto it's own.||
 |SigilShedder|When the bearer is played, any sigils the bearer has will be removed, and the player will gain an Unnatural Creature(see Cards section) in their hand for each sigil lost.</br>These creatures will have one added sigil each, corresponding to the lost sigil.</br>If the bearer had no sigils to lose, it will create a single, blank creature in the player's hand.||
 |InherentUndying|When the bearer perishes, an exact copy of the bearer will be created in the player's hand.||
+|InherentCardOnHit|When the bearer is struck, a set creature is created in the player's hand.||
 
 </details>
 
@@ -304,5 +326,13 @@ A list of properties which modders using this sigil pack may apply to their card
 |CustomGiftBearerSpawnsRare|If set to any value, the card will give rare cards with the custom Gift Bearer sigil.|
 |PreventPlay|If set to any value, the card will be unable to be played during combat.|
 |AllStrikesDoubled|If set to any value, the card will strike all spaces which it would normally strike an additional time when attacking.|
+|InherentCardOnHitDef|If set to a valid card ID, will determine what creature the card gives with the InherentCardOnHit special ability.|
+|LegionCardOverride|If set to a valid card ID, will determine what creatures the card gives with the Legion sigil.|
+|SummonerGivesRareCards|If set to any value, the card will give a selection of Rare cards with the Summoner sigil.|
+|SummonerAdoptsMods|If set to any value, options given by the summoner sigil when applied to the card will adopt the card's modifications.|
+|NumberOfSummonerAddedSigils|If set to a number, card options given by the summoner sigil will have that number of randomly chosen added sigils.|
+|NumberOfSummonerOptions|If set to a number, the summoner sigil will give that number of options instead of the default 3.|
+|LegionCardOverride|If set to a valid card ID, will determine what creatures the card gives with the Legion sigil.|
+|VenatorTransformation|If set to a valid card ID, will determine what the card transforms into with the Venator sigil.|
 
 </details>
