@@ -200,11 +200,47 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |**Snare**|3|When the sigil bearer is played, it consumes the opposing creature. The opposing creature will be released back into the opposing space when the sigil bearer perishes.||
 |**Bully**|1|The sigil bearer will strike the least powerful opponent card when it attacks.||
 |**Legion**|4|When struck, the sigil bearer will create a number of Spirit Beasts in the owner's hand equal to how much health the sigil bearer has remining. After this, the sigil bearer will perish.|Configurable.|
+|**Trajectile Quills**|2|When the sigil bearer is struck, it's owner chooses an opponent card to be dealt 1 damage.||
+|**Blood Gusher**|4|When the sigil bearer kills a creature, itself as well as creatures to it's left and right gain +1 health.||
+|**Propagation**|2|When the sigil bearer kills a creature, a set card is created on the board to the bearer's left or right.|Configurable.|
+|**Eye for Battle**|-2|The sigil bearer will lose all attack power if it is not directly opposing an enemy creature.||
+|**Wingrider**|1|If a friendly creature with the airborne sigil is played while the sigil bearer is in the owner's hand, the sigil bearer will be played for free adjacent to the airborne card.||
+|**Bisection**|3|When the sigil bearer kills a creature, two free copies of the slain creature are created in the hand. These copies have zero power, and halved health.||
+|**Emancipation**|3|When the sigil bearer is played, copies of any cards which the player has in bottle items are created in the owner's hand without expending the bottle.||
+|**Cheater**|2|When the sigil bearer kills a creature, one direct damage is dealt to the opponent.||
+|**Collector**|1|At the end of the turn, the sigil bearer will strafe. Cards which are in the way of the sigil bearer are returned to the owner's hand.||
+|**Collateral Damage**|3|At the end of the turn, the card which is physically closest to the sigil bearer on the board will be dealt ten damage.||
+|**Siphon**|2|Creatures to the left of the sigil bearer lose all power. The sigil bearer gains power equal to the stats lost by the adjacent card.||
+|**Hook Line and Sinker**|4|When the sigil bearer perishes by combat, the enemy creature opposing it will be pulled across the board and into the bearers old space.||
+|**Squirrel King**|3|When the sigil bearer deals damage to a creature, a squirrel is created in the owner's hand.||
+|**Spurred**|2|The sigil bearer gains +1 power when the slot directly opposing it is occupied.|Configurable.|
+|**Sharp Shot**|4|When the sigil bearer takes fatal damage, it gains +2 power and attacks once before perishing.||
+|**Enemy Lines**|5|The sigil bearer will strike all lanes that it is not directly opposing when it attacks.||
+|**Painful Presence**|2|At the end of the turn, all creatures adjacent to the sigil bearer horizontally, vertically, or diagonally take 1 damage.||
+|**Bloodborn**|1|When the sigil bearer is sacrificed, it will transform to or from it's alternate form instead of perishing.|Configurable.|
+|**Armortify**|4|When the sigil bearer kills a creature, it gains the Armored Sigil.||
+|**Distraction**|2|When the sigil bearer would be struck, it moves to the right or left and leaves a set card behind.|Configurable. Uses the same card spawn parameters as Loose Tail.|
+|**Flank Blast**|-2|When the sigil bearer perishes, adjacent friendly creatures are dealt 10 damage.||
+|**Split Detonation**|5|When the sigil bearer perishes, creatures which are diagonally adjacent to it are dealt 10 damage.||
+|**Card Shedder**|3|After attacking, the sigil bearer strafes, and leaves a set card behind.|Configurable.|
+|**Sapphire Heart**|3|When the sigil bearer perishes, a Sapphire Mox is created in it's place.||
+|**Emerald Heart**|3|When the sigil bearer perishes, an Emerald Mox is created in it's place.||
+|**Ruby Core**|3|When the sigil bearer perishes, a Ruby Vessel is created in it's place.||
+|**Emerald Core**|3|When the sigil bearer perishes, a Emerald Vessel is created in it's place.||
+|**Sapphire Core**|3|When the sigil bearer perishes, a Sapphire Vessel is created in it's place.||
+|**Docile**|-2|The sigil bearer will wait a set number of turns between attacking.|Configurable.|
+|**Reroute**|0|At the end of the turn, the sigil bearer will swap places with a random creature on the same side of the board.||
+|**Globetrotter**|-1|After attacking, the sigil bearer will strafe. If met with an obstruction, it will attempt to move to the other side of the board and circle around.||
 |**Waterborne Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Waterborne sigil.||
 |**Sprinter Latch**|0|When the sigil bearer dies, it's owner chooses a card to gain the Sprinter sigil.||
 |**Burning Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Burning sigil.||
 |**Burrower Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Burrower sigil.||
 |**Weird Latch**|1|When the sigil bearer is drawn, this sigil is replaced by a random latch sigil.||
+|**Null Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Null Conduit sigil.||
+|**Frail Latch**|2|When the sigil bearer dies, it's owner chooses a card to gain the Frail sigil.||
+|**Haunter Latch**|4|When the sigil bearer dies, it's owner chooses a card to gain the Haunter sigil.||
+|**Overclocked Latch**|3|When the sigil bearer dies, it's owner chooses a card to gain +1 power and the Overclocked sigil.||
+|**Gem Latch**|3|When the sigil bearer dies, it's owner chooses a card to become gemified.||
 |**Repulsive When Powered**|4|While the sigil bearer is within a conduit, if another creature would strike the sigil bearer, it does not.||
 
 ### Activated Sigils
@@ -223,6 +259,8 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |<img align="center" src="https://user-images.githubusercontent.com/71043695/202455111-847135da-2d78-4d16-a710-ce2659b4b6c8.png">|**Carnivore**|2|2<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer gains 3 power.||
 |<img align="center" src="https://user-images.githubusercontent.com/71043695/202455221-fb0bb85d-c30c-4a8b-b075-9c08296e39fc.png">|**Deadbeat**|1|*Free*|When activated, the owner may pick another creature on their side of the board, and kill it.||
 |<img align="center" src="https://user-images.githubusercontent.com/71043695/202454913-be6e7890-9949-4555-8391-7016e70aa813.png">|**Bloodbait**|1|1<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer will return to the owner's hand.||
+||**Trained Flier**|1|*Free*|When activated, the sigil bearer will gain flight until next upkeep. If the sigil bearer already had flight, it will lose flight until next upkeep.||
+||**Trained Swimmer**|1|*Free*|When activated, the sigil bearer will gain the effect of the Waterborne sigil until next upkeep.||
 
 </details>
 
@@ -249,6 +287,12 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |Sin Eater|Power|Value represented is equal to the number of sigils which were present on the cards sacrificed to play the bearer.||
 |Ambitious|Power|Value represented is equal to the highest damage number present on the board.|Recalculates at the start of each turn.|
 |Strength In Numbers|Power|Value represented is equal to the number of creatures with the Strength in Numbers ability on the board, including opponent creatures.||
+|Pack Power|Power|Value represented is equal to the number of items the player holds.||
+|Pack Power Plus|Power|Value represented is equal to twice the number of items the player holds.||
+|Trinket Vitality|Health|Value represented is equal to twice the number of items the player holds.||
+|Half Charged|Power|Value represented is equal to half the player's Energy, rounded up.||
+|Greenhorn|Health|Value represented is equal to twice the number of green gems that were on the board when the bearer was played.||
+|Fabled|Power|Value represented is equal to twice the number of rare cards on the board.||
 
 </details>
 
@@ -333,5 +377,12 @@ A list of properties which modders using this sigil pack may apply to their card
 |NumberOfSummonerAddedSigils|If set to a number, card options given by the summoner sigil will have that number of randomly chosen added sigils.|
 |NumberOfSummonerOptions|If set to a number, the summoner sigil will give that number of options instead of the default 3.|
 |VenatorTransformation|If set to a valid card ID, will determine what the card transforms into with the Venator sigil.|
+|BloodrunnerLeaveBehind|If set to a valid card ID, the bearer will leave that card behind in it's old space when it moves via the Bloodrunner sigil.|
+|PropagationOverride|If set to a valid card ID, will determine what creatures the card gives with the Propagation sigil.|
+|CustomSpurredBuff|If set to a number, controls how much damage the bearer gains from the Spurred Sigil. Spurred has inherent icon support for up to +3 damage.|
+|BloodBornTransformation|If set to a valid card ID, will determine what the card transforms into with the Bloodborn sigil.|
+|CustomDistractionMax|If set to a number, controls how many times the Distraction sigil can activate before being depleted.|
+|CardShedderLeaveBehind|If set to a valid card ID, the bearer will leave that card behind in it's old space when it moves via the Card Shedder sigil.|
+|CustomDocileCounter|If set to a number, controls how many turns the bearer waits between attacking with the Docile sigil.|
 
 </details>
