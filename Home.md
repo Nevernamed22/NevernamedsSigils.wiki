@@ -386,5 +386,6 @@ A list of properties which modders using this sigil pack may apply to their card
 |CustomDistractionMax|If set to a number, controls how many times the Distraction sigil can activate before being depleted.|
 |CardShedderLeaveBehind|If set to a valid card ID, the bearer will leave that card behind in it's old space when it moves via the Card Shedder sigil.|
 |CustomDocileCounter|If set to a number, controls how many turns the bearer waits between attacking with the Docile sigil.|
+|CustomValuablePayoutAmount|If set to a number, controls how many units of the respective act's currency the bearer will give upon death.|
 
 </details>
