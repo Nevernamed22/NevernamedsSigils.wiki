@@ -231,6 +231,8 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |**Docile**|-2|The sigil bearer will wait a set number of turns between attacking.|Configurable.|
 |**Reroute**|0|At the end of the turn, the sigil bearer will swap places with a random creature on the same side of the board.||
 |**Globetrotter**|-1|After attacking, the sigil bearer will strafe. If met with an obstruction, it will attempt to move to the other side of the board and circle around.||
+|**Drop**|2|If the sigil bearer is drawn as part of your opening hand, it will automatically be played for free in a random space on your side of the board.||
+|**Unlucky**|3|While the sigil bearer is on the board, enemy cards have a chance to lose power, health, or sigils when they are played.||
 |**Waterborne Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Waterborne sigil.||
 |**Sprinter Latch**|0|When the sigil bearer dies, it's owner chooses a card to gain the Sprinter sigil.||
 |**Burning Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Burning sigil.||
