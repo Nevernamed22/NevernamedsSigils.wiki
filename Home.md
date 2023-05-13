@@ -331,6 +331,8 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 <details>
 <summary>List of Tribes (Click to Expand)</summary>
 
+*Special traits that determine the card interacting with specific totems or other effects.*
+
 |Name|General concept|
 |-|:-:|
 |Arachnid|Spiders, Scorpions, Ticks, and many other eight-legged arthropods fall into the category of Arachnids.|
@@ -343,7 +345,8 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 
 <details>
 <summary>List of Extended Properties (Click to Expand)</summary>
-A list of properties which modders using this sigil pack may apply to their cards to grant them various special properties.
+
+*A list of properties which modders using this sigil pack may apply to their cards to grant them various special properties.*
 
 |Name|Effect|
 |-|:-:|
@@ -405,7 +408,8 @@ A list of properties which modders using this sigil pack may apply to their card
 
 <details>
 <summary>List of Appearance Behaviors (Click to Expand)</summary>
-A list of appearance behaviors which modders using this sigil pack may apply to their cards to grant them different backgrounds or appearances.
+
+*A list of appearance behaviors which modders using this sigil pack may apply to their cards to grant them different backgrounds or appearances.*
 
 |Name|Appearance|Notes|
 |-|:-:|:-:|
