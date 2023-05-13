@@ -30,6 +30,7 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 |**Wormy Tail**|*Free*|0|2||*None*||Loose Tail on Rodents||
 |**Wriggling Pereiopod**|*Free*|0|2||*None*||Loose Tail on Crustaceans||
 |**Bud**|*Free*|0|3||*None*||Propagation||
+|**Vomit**|*Free*|0|1|Repulsive, Doomed, Mighty Leap|*None*||Expulsion||
 
 </details>
 
@@ -115,8 +116,10 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 |**Subaquatic Spines**|3|The sigil bearer will submerge itself during the opponent's turn. Creatures which attack the space the sigil bearer is in will take 1 damage.||
 |**Frail**|-2|If the sigil bearer takes any damage, it will die.||
 |**Caustic**|3|When the sigil bearer perishes, the creature that killed it will also die.||
+|**Unlucky**|3|While the sigil bearer is alive on the board, cards played by the opponent have a chance to have debuffed stats, or lose a random sigil.||
 |**Amorphous (Act 2)**|3|A special version of the Amorphous sigil which functions in Act 2, and can take on Act 2 sigils.||
 |**Ant Guardian**|3|When any card with the Ant trait on the same side of the board as the sigil bearer is struck, the sigil bearer will attack the striker in retaliation.|If the sigil bearer has the Ant trait, it will not avenge itself.|
+|**Drop**|2|If the sigil bearer is drawn as part of your opening hand, it will be automatically played on a random board space for free.||
 |**Moxcraft**|3|When the sigil bearer is struck, a random mox gem is created in the owner's hand.||
 |**Woodsie Lord**|3|When the sigil bearer is played, an Enchanted Pine is created in every empty space on the board.||
 |**Fringe Strike**|4|The sigil bearer will always strike the leftmost and rightmost opponent spaces when it attacks.||
@@ -235,8 +238,11 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 |**Docile**|-2|The sigil bearer will wait a set number of turns between attacking.|Configurable.|
 |**Reroute**|0|At the end of the turn, the sigil bearer will swap places with a random creature on the same side of the board.||
 |**Globetrotter**|-1|After attacking, the sigil bearer will strafe. If met with an obstruction, it will attempt to move to the other side of the board and circle around.||
-|**Drop**|2|If the sigil bearer is drawn as part of your opening hand, it will automatically be played for free in a random space on your side of the board.||
-|**Unlucky**|3|While the sigil bearer is on the board, enemy cards have a chance to lose power, health, or sigils when they are played.||
+|**Expulsion**|2|When the sigil bearer takes damage, it regurgitates it's contents into the adjacent space to the right.|Configurable.|
+|**Crunchy**|0|When the sigil bearer is sacrificed, it generates one bone for its owner.||
+|**Instant Effect**|-3|After resolving on the board, the sigil bearer will immediately perish.||
+|**Wimpy**|-1|When [creature] deals damage to a creature, it will always deal 1 less damage than it should.||
+|**Osteoklepty**|4|When the sigil bearer is played, it steals all of the opponents bones for it's owner.||
 |**Waterborne Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Waterborne sigil.||
 |**Sprinter Latch**|0|When the sigil bearer dies, it's owner chooses a card to gain the Sprinter sigil.||
 |**Burning Latch**|1|When the sigil bearer dies, it's owner chooses a card to gain the Burning sigil.||
@@ -265,8 +271,8 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 |<img align="center" src="https://user-images.githubusercontent.com/71043695/202455111-847135da-2d78-4d16-a710-ce2659b4b6c8.png">|**Carnivore**|2|2<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer gains 3 power.||
 |<img align="center" src="https://user-images.githubusercontent.com/71043695/202455221-fb0bb85d-c30c-4a8b-b075-9c08296e39fc.png">|**Deadbeat**|1|*Free*|When activated, the owner may pick another creature on their side of the board, and kill it.||
 |<img align="center" src="https://user-images.githubusercontent.com/71043695/202454913-be6e7890-9949-4555-8391-7016e70aa813.png">|**Bloodbait**|1|1<img align="center" src="https://tinyurl.com/2h32echh">|When activated, the sigil bearer will return to the owner's hand.||
-||**Trained Flier**|1|*Free*|When activated, the sigil bearer will gain flight until next upkeep. If the sigil bearer already had flight, it will lose flight until next upkeep.||
-||**Trained Swimmer**|1|*Free*|When activated, the sigil bearer will gain the effect of the Waterborne sigil until next upkeep.||
+|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Sigils/Activated/trainedflier.png">|**Trained Flier**|1|*Free*|When activated, the sigil bearer will gain flight until next upkeep. If the sigil bearer already had flight, it will lose flight until next upkeep.||
+|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Sigils/Activated/trainedswimmer.png">|**Trained Swimmer**|1|*Free*|When activated, the sigil bearer will gain the effect of the Waterborne sigil until next upkeep.||
 
 </details>
 
@@ -336,7 +342,7 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 ## Extended Properties
 
 <details>
-<summary>List of Extended Properties(Click to Expand)</summary>
+<summary>List of Extended Properties (Click to Expand)</summary>
 A list of properties which modders using this sigil pack may apply to their cards to grant them various special properties.
 
 |Name|Effect|
@@ -391,5 +397,23 @@ A list of properties which modders using this sigil pack may apply to their card
 |CardShedderLeaveBehind|If set to a valid card ID, the bearer will leave that card behind in it's old space when it moves via the Card Shedder sigil.|
 |CustomDocileCounter|If set to a number, controls how many turns the bearer waits between attacking with the Docile sigil.|
 |CustomValuablePayoutAmount|If set to a number, controls how many units of the respective act's currency the bearer will give upon death.|
+|ExpulsionOverride|If set to a valid card ID, will determine what creatures the card gives with the Expulsion sigil.|
+
+</details>
+
+## Custom Appearances
+
+<details>
+<summary>List of Appearance Behaviors (Click to Expand)</summary>
+A list of appearance behaviors which modders using this sigil pack may apply to their cards to grant them different backgrounds or appearances.
+
+|Name|Appearance|Notes|
+|-|:-:|:-:|
+|GreyCardBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/grey_cardback.png">||
+|GrueBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/grue_cardback.png">||
+|InstantEffectCardBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/instanteffect_cardback.png">|Will take a different appearance depending if the card is a common or a rare.<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/instanteffect_cardback_rare.png">|
+|RareTerrainBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/rareterrain_cardback.png">||
+|TechPaperCardBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/tech_bg.png">||
+|PixelBloodDecal|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/pixelblooddecal.png">|Act 2|
 
 </details>
