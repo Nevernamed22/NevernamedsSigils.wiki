@@ -1,6 +1,6 @@
 # Nevernamed's Sigilarium
 Adds a wide collection of sigils across all acts of Inscryption, with a focus on Act 1 / Kaycee's Mod. Also includes variable stats and tribes!
-For those looking to use my sigils in their own mods, the mod GUID is 'nevernamed.inscryption.sigils'
+For those looking to use my sigils in their own mods, the mod GUID is *nevernamed.inscryption.sigils*
 
 ## Cards
 
@@ -22,10 +22,14 @@ For those looking to use my sigils in their own mods, the mod GUID is 'nevername
 |**Mess**|*Free*|0|2|Stinky|*None*||Incontinent||
 |**Termite**|2<img align="center" src="https://tinyurl.com/3afzj9ca">|1|2||Insect||Termite King, Termatriarch||
 |**Mayfly**|1<img align="center" src="https://tinyurl.com/3afzj9ca">|1|1|Airborne, Brittle|Insect||Buzz Off||
-|**The Prospector**|2<img align="center" src="https://tinyurl.com/2h32echh">|2|3|Guardian, Gold Rush|||Copier||
-|**Royal Dominguez**|5<img align="center" src="https://tinyurl.com/3afzj9ca">|1|3|Skeleton Crew, Fire In The Hole|||Copier||
-|**Remote Controller**|1<img align="center" src="https://tinyurl.com/3kmtw322">|0|2||||Remote Controlled||
-|**Spirit Beast**|1<img align="center" src="https://tinyurl.com/2h32echh">|1|2||||Legion||
+|**The Prospector**|2<img align="center" src="https://tinyurl.com/2h32echh">|2|3|Guardian, Gold Rush|*None*||Copier||
+|**Royal Dominguez**|5<img align="center" src="https://tinyurl.com/3afzj9ca">|1|3|Skeleton Crew, Fire In The Hole|*None*||Copier||
+|**Remote Controller**|1<img align="center" src="https://tinyurl.com/3kmtw322">|0|2||*None*||Remote Controlled||
+|**Spirit Beast**|1<img align="center" src="https://tinyurl.com/2h32echh">|1|2||*None*||Legion||
+|**Shadowed Creature**|*Free*|1|1||*None*||Card Shedder||
+|**Wormy Tail**|*Free*|0|2||*None*||Loose Tail on Rodents||
+|**Wriggling Pereiopod**|*Free*|0|2||*None*||Loose Tail on Crustaceans||
+|**Bud**|*Free*|0|3||*None*||Propagation||
 
 </details>
 
