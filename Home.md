@@ -283,28 +283,28 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 
 *Special power or health stat icons which change in response to stimuli.*
 
-|Name|Type|Description|Notes|
-|-|:-:|:-:|:-:|
-|Ant Plus Two|Power|Value represented is equal to the number of Ants on the same side of the board, plus two.||
-|Health Damage|Power|Value represented is equal to the bearer's current Health.||
-|Blood And Bone|Power|Value represented is equal to the opposing card's blood cost plus half the opposing card's bone cost.||
-|Director Of The Board|Power|Value represented is equal to the number of cards on the board, including opponent cards.||
-|Damage Dice|Power|Value represented starts at 3, and at the beginning of all subsequent turns will change to a random number between 1 and 6.||
-|Birds of a Feather|Power|Value represented is equal to the number of Avian tribe creatures on the board, including Opponent creatures.||
-|Pack Hunter|Power|Value represented is equal to the number of Canine tribe creatures on the board, including Opponent creatures.||
-|Herding Beast|Power|Value represented is equal to the number of Hooved tribe creatures on the board, including Opponent creatures.||
-|World Wide Web|Power|Value represented is equal to the number of Arachnid tribe creatures on the board, including Opponent creatures.||
-|Boned|Health|Value represented is equal to the number of bones the player had when the card was played. Does not fluctuate with future bone changes.||
-|One Half Squirrels|Power|Value represented is equal to half the number of Squirrels remaining in the player's side deck.||
-|Sin Eater|Power|Value represented is equal to the number of sigils which were present on the cards sacrificed to play the bearer.||
-|Ambitious|Power|Value represented is equal to the highest damage number present on the board.|Recalculates at the start of each turn.|
-|Strength In Numbers|Power|Value represented is equal to the number of creatures with the Strength in Numbers ability on the board, including opponent creatures.||
-|Pack Power|Power|Value represented is equal to the number of items the player holds.||
-|Pack Power Plus|Power|Value represented is equal to twice the number of items the player holds.||
-|Trinket Vitality|Health|Value represented is equal to twice the number of items the player holds.||
-|Half Charged|Power|Value represented is equal to half the player's Energy, rounded up.||
-|Greenhorn|Health|Value represented is equal to twice the number of green gems that were on the board when the bearer was played.||
-|Fabled|Power|Value represented is equal to twice the number of rare cards on the board.||
+|Icon|Name|Type|Description|Notes|
+|-|:-:|:-:|:-:|:-:|
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/antplustwo.png">|Ant Plus Two|Power|Value represented is equal to the number of Ants on the same side of the board, plus two.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/healthdamage.png">|Health Damage|Power|Value represented is equal to the bearer's current Health.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/bloodandbone.png">|Blood And Bone|Power|Value represented is equal to the opposing card's blood cost plus half the opposing card's bone cost.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/directoroftheboard.png">|Director Of The Board|Power|Value represented is equal to the number of cards on the board, including opponent cards.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/damagedice.png">|Damage Dice|Power|Value represented starts at 3, and at the beginning of all subsequent turns will change to a random number between 1 and 6.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/birdsofafeather.png">|Birds of a Feather|Power|Value represented is equal to the number of Avian tribe creatures on the board, including Opponent creatures.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/packhunter.png">|Pack Hunter|Power|Value represented is equal to the number of Canine tribe creatures on the board, including Opponent creatures.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/herdingbeast.png">|Herding Beast|Power|Value represented is equal to the number of Hooved tribe creatures on the board, including Opponent creatures.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/worldwideweb.png">|World Wide Web|Power|Value represented is equal to the number of Arachnid tribe creatures on the board, including Opponent creatures.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/boned.png">|Boned|Health|Value represented is equal to the number of bones the player had when the card was played. Does not fluctuate with future bone changes.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/onehalfsquirrels.png">|One Half Squirrels|Power|Value represented is equal to half the number of Squirrels remaining in the player's side deck.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/sineater.png">|Sin Eater|Power|Value represented is equal to the number of sigils which were present on the cards sacrificed to play the bearer.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/ambitious.png">|Ambitious|Power|Value represented is equal to the highest damage number present on the board.|Recalculates at the start of each turn.|
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/strengthinnumbers.png">|Strength In Numbers|Power|Value represented is equal to the number of creatures with the Strength in Numbers ability on the board, including opponent creatures.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/packpower.png">|Pack Power|Power|Value represented is equal to the number of items the player holds.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/packpowerplus.png">|Pack Power Plus|Power|Value represented is equal to twice the number of items the player holds.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/trinketvitality.png">|Trinket Vitality|Health|Value represented is equal to twice the number of items the player holds.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/halfcharged.png">|Half Charged|Power|Value represented is equal to half the player's Energy, rounded up.||
+|<img align="center" width="50" length="50" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/PixelOther/greenhorn_pixel.png">|Greenhorn|Health|Value represented is equal to twice the number of green gems that were on the board when the bearer was played.||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/fabled.png">|Fabled|Power|Value represented is equal to twice the number of rare cards on the board.||
 
 </details>
 
@@ -333,11 +333,11 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 
 *Special traits that determine the card interacting with specific totems or other effects.*
 
-|Name|General concept|
-|-|:-:|
-|Arachnid|Spiders, Scorpions, Ticks, and many other eight-legged arthropods fall into the category of Arachnids.|
-|Crustaceans|Crabs, lobsters, isopods, even barnacles! At the end of the day, we all return to crab.|
-|Rodent|Mice, rats, beavers, and even squirrels. All of these peculiar little mammals fall under the order of Rodentia.|
+|Icon|Name|General concept|
+|-|:-:|:-:|
+|<img align="center" width="50%" length="50%" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/arachnid_tribe.png">|Arachnid|Spiders, Scorpions, Ticks, and many other eight-legged arthropods fall into the category of Arachnids.|
+|<img align="center" width="50%" length="50%" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/crustacean_tribe.png">|Crustaceans|Crabs, lobsters, isopods, even barnacles! At the end of the day, we all return to crab.|
+|<img align="center" width="50%" length="50%" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Other/rodent_tribe.png">|Rodent|Mice, rats, beavers, and even squirrels. All of these peculiar little mammals fall under the order of Rodentia.|
 
 </details>
 
@@ -413,11 +413,11 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 
 |Name|Appearance|Notes|
 |-|:-:|:-:|
-|GreyCardBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/grey_cardback.png">||
-|GrueBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/grue_cardback.png">||
-|InstantEffectCardBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/instanteffect_cardback.png"><img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/instanteffect_cardback_rare.png">|Will take a different appearance depending if the card is a common or a rare.|
-|RareTerrainBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/rareterrain_cardback.png">||
-|TechPaperCardBackground|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/tech_bg.png">||
+|GreyCardBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/grey_cardback.png">||
+|GrueBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/grue_cardback.png">||
+|InstantEffectCardBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/instanteffect_cardback.png"><img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/instanteffect_cardback_rare.png">|Will take a different appearance depending if the card is a common or a rare.|
+|RareTerrainBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/rareterrain_cardback.png">||
+|TechPaperCardBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/tech_bg.png">||
 |PixelBloodDecal|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/pixelblooddecal.png">|Act 2|
 
 </details>
