@@ -9,28 +9,28 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 
 *This is a list of new cards which are created by the sigil and trait effects in the mod. They do not appear outside of sigil effects.*
 
-|Name|Cost|Power|Health|Sigils|Tribe|Traits|Created By|Notes|
-|-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Web**|*Free*|0|1|Web, Remove, Mighty Leap|*None*|Terrain, NoBones|Weaver||
-|**Guts**|*Free*|0|1|Fledgling(3 Turns)|*None*|Terrain|Gut Spewer, Exploding Corpse, Organ Thief|Evolves into Festering Guts|
-|**Festering Guts**|*Free*|0|1|Doomed|*None*|Terrain|Guts w/ Fledgling||
-|**Claw (Left)**|*Free*|1|1|Crooked Strike Right, Claw|*None*||Clawed||
-|**Claw (Right)**|*Free*|1|1|Crooked Strike Left, Claw|*None*||Clawed||
-|**Clone Grub**|*Free*|0|2|Fledgling|*None*||Parthenogenesis|Evolves into whatever created the Clone Grub via the Parthenogenesis sigil.|
-|**Enchanted Pine**|*Free*|0|2|Mighty Leap, Gem Dependent|*None*||Woodsie Lord||
-|**Unnatural Creature**|*Free*|1|1||*None*||SigilShedder||
-|**Mess**|*Free*|0|2|Stinky|*None*||Incontinent||
-|**Termite**|2<img align="center" src="https://tinyurl.com/3afzj9ca">|1|2||Insect||Termite King, Termatriarch||
-|**Mayfly**|1<img align="center" src="https://tinyurl.com/3afzj9ca">|1|1|Airborne, Brittle|Insect||Buzz Off||
-|**The Prospector**|2<img align="center" src="https://tinyurl.com/2h32echh">|2|3|Guardian, Gold Rush|*None*||Copier||
-|**Royal Dominguez**|5<img align="center" src="https://tinyurl.com/3afzj9ca">|1|3|Skeleton Crew, Fire In The Hole|*None*||Copier||
-|**Remote Controller**|1<img align="center" src="https://tinyurl.com/3kmtw322">|0|2||*None*||Remote Controlled||
-|**Spirit Beast**|1<img align="center" src="https://tinyurl.com/2h32echh">|1|2||*None*||Legion||
-|**Shadowed Creature**|*Free*|1|1||*None*||Card Shedder||
-|**Wormy Tail**|*Free*|0|2||*None*||Loose Tail on Rodents||
-|**Wriggling Pereiopod**|*Free*|0|2||*None*||Loose Tail on Crustaceans||
-|**Bud**|*Free*|0|3||*None*||Propagation||
-|**Vomit**|*Free*|0|1|Repulsive, Doomed, Mighty Leap|*None*||Expulsion||
+|Portrait|Name|Cost|Power|Health|Sigils|Tribe|Traits|Created By|Notes|
+|-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/web.png">|**Web**|*Free*|0|1|Web, Remove, Mighty Leap|*None*|Terrain, NoBones|Weaver||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/guts.png">|**Guts**|*Free*|0|1|Fledgling(3 Turns)|*None*|Terrain|Gut Spewer, Exploding Corpse, Organ Thief|Evolves into Festering Guts|
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/festeringguts.png">|**Festering Guts**|*Free*|0|1|Doomed|*None*|Terrain|Guts w/ Fledgling||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/claw_left.png">|**Claw (Left)**|*Free*|1|1|Crooked Strike Right, Claw|*None*||Clawed||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/claw_right.png">|**Claw (Right)**|*Free*|1|1|Crooked Strike Left, Claw|*None*||Clawed||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/clonegrub.png">|**Clone Grub**|*Free*|0|2|Fledgling|*None*||Parthenogenesis|Evolves into whatever created the Clone Grub via the Parthenogenesis sigil.|
+|<img align="center" width="114" length="94" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/PixelCards/enchantedpine_pixel.png">|**Enchanted Pine**|*Free*|0|2|Mighty Leap, Gem Dependent|*None*||Woodsie Lord||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/unnaturalcreature.png">|**Unnatural Creature**|*Free*|1|1||*None*||SigilShedder||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/mess.png">|**Mess**|*Free*|0|2|Stinky|*None*||Incontinent||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/termite.png">|**Termite**|2<img align="center" src="https://tinyurl.com/3afzj9ca">|1|2||Insect||Termite King, Termatriarch||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/mayfly.png">|**Mayfly**|1<img align="center" src="https://tinyurl.com/3afzj9ca">|1|1|Airborne, Brittle|Insect||Buzz Off||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/copiedprospector.png">|**The Prospector**|2<img align="center" src="https://tinyurl.com/2h32echh">|2|3|Guardian, Gold Rush|*None*||Copier||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/copiedroyal.png">|**Royal Dominguez**|5<img align="center" src="https://tinyurl.com/3afzj9ca">|1|3|Skeleton Crew, Fire In The Hole|*None*||Copier||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/remotecontroller.png">|**Remote Controller**|1<img align="center" src="https://tinyurl.com/3kmtw322">|0|2||*None*||Remote Controlled||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/spiritbeast.png">|**Spirit Beast**|1<img align="center" src="https://tinyurl.com/2h32echh">|1|2||*None*||Legion||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/shadowedcreature.png">|**Shadowed Creature**|*Free*|1|1||*None*||Card Shedder||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/wormytail.png">|**Wormy Tail**|*Free*|0|2||*None*||Loose Tail on Rodents||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/wrigglingpereiopod.png">|**Wriggling Pereiopod**|*Free*|0|2||*None*||Loose Tail on Crustaceans||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/bud.png">|**Bud**|*Free*|0|3||*None*||Propagation||
+|<img align="center" src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/vomit.png">|**Vomit**|*Free*|0|1|Repulsive, Doomed, Mighty Leap|*None*||Expulsion||
 
 </details>
 
