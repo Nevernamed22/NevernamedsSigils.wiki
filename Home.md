@@ -361,6 +361,7 @@ For those looking to use my sigils in their own mods, the mod GUID is *nevername
 |ClawedLeftClawOverride|If set to a valid card ID, will override the definition of the left claw the card will spawn with the Clawed sigil.|
 |ClawedRightClawOverride|If set to a valid card ID, will override the definition of the right claw the card will spawn with the Clawed sigil.|
 |CustomTransformerTransformation|If set to a valid card ID, will determine what the card transforms into with the custom Transformer sigil.|
+|WaitsForOneTurnOnCustomTransform|If set to any value, will cause the card to wait one full turn before transforming via the Transformer sigil. This is useful for when the card is created mid-combat as normally it would immediately transform right after being created.|
 |TwisterTransformation|If set to a valid card ID, will determine what the card transforms into with the Twister sigil.|
 |GutSpewerGutOverride|If set to a valid card ID, will override the definition of the Guts the card will spawn with the Gut Spewer sigil.|
 |ExplodingCorpseGutOverride|If set to a valid card ID, will override the definition of the Guts the card will spawn with the Exploding Corpse sigil.|
