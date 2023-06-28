@@ -1,0 +1,9 @@
+*A list of appearance behaviors which modders using this sigil pack may apply to their cards to grant them different backgrounds or appearances.*
+|Name|Appearance|Notes|
+|-|:-:|:-:|
+|GreyCardBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/grey_cardback.png">||
+|GrueBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/grue_cardback.png">||
+|InstantEffectCardBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/instanteffect_cardback.png"><img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/instanteffect_cardback_rare.png">|Will take a different appearance depending if the card is a common or a rare.|
+|RareTerrainBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/rareterrain_cardback.png">||
+|TechPaperCardBackground|<img align="center" width="50%" length="50%" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/tech_bg.png">||
+|PixelBloodDecal|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/pixelblooddecal.png">|Act 2|
