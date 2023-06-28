@@ -1,7 +1,4 @@
 *This is a list of new cards which are created by the sigil and trait effects in the mod. They do not appear outside of sigil effects.*
-<details>
-
-<summary>List of Cards (Click to Expand)</summary>
 
 |Portrait|Name|Cost|Power|Health|Sigils|Traits|Created By|Notes|
 |-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -68,5 +65,3 @@
 |<img align="center" width="114" length="94"  src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/FaceToFace/melter_pixel.png">|**Melter**|*Free*|2|2|Frozen Away||Face To Face in the Act 2 Melter fight|Creates a M3atB0t on death.|
 |<img align="center" width="114" length="94"  src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/FaceToFace/dredger_pixel.png">|**Dredger**|*Free*|3|3|Waterborne||Face To Face in the Act 2 Dredger fight||
 |<img align="center" width="114" length="94"  src="https://github.com/Nevernamed22/NevernamedsSigils/blob/master/NevernamedsSigils/Resources/Cards/FaceToFace/p03_pixel.png">|**P03**|3<img align="center" src="https://tinyurl.com/3kmtw322">|3|3|Globetrotter, Revolve||Face To Face in the Act 2 P03 fight|Leaves behind Automatons as it moves.|
-
-</details>
